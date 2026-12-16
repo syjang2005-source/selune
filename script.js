@@ -1,0 +1,1 @@
+const b=document.querySelector(".menu"),n=document.querySelector("nav");b.addEventListener("click",()=>{const open=n.classList.toggle("open");b.setAttribute("aria-expanded",String(open));b.setAttribute("aria-label",open?"메뉴 닫기":"메뉴 열기")});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&n.classList.contains("open")){b.click();b.focus()}});
